@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "compatibilityLevel": "JAVA_8",
+    "minVersion": "0.8",
+    "package": "org.polyfrost.oneconfigfixes.mixin",
+    "refmap": "mixins.oneconfigfixes.refmap.json",
+    "verbose": true,
+    "client": [
+        "Mixin_FileBackend",
+        "Mixin_ConfigManagerCompanion"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
