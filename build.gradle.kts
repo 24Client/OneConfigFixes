@@ -107,7 +107,10 @@ dependencies {
     modImplementation("org.polyfrost.oneconfig:$mcversion-$loader:$oneconfigversion")
 
     testImplementation("org.junit.jupiter:junit-jupiter:${sc.properties.get<String>("deps.junit")}")
-    testImplementation("net.fabricmc:fabric-loader-junit:$loaderversion")
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+    if (!isOrnithe) {
+        testImplementation("net.fabricmc:fabric-loader-junit:$loaderversion")
+    }
 
     errorprone("com.google.errorprone:error_prone_core:${sc.properties.get<String>("deps.errorprone")}")
 }
