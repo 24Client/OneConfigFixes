@@ -7,7 +7,12 @@
     "verbose": true,
     "client": [
         "Mixin_FileBackend",
-        "Mixin_ConfigManagerCompanion"
+        "Mixin_ConfigManagerCompanion",
+        "Mixin_ModCardGrouping",
+        "Mixin_ModOrder",
+        "Mixin_ShellNavigation",
+        "Mixin_ModsScreen",
+        "Mixin_CommandPalette"
     ],
     "injectors": {
         "defaultRequire": 1

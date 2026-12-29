@@ -3,10 +3,15 @@
   "id": "${mod_id}",
   "name": "${mod_name}",
   "version": "${mod_version}",
-  "description": "Fixes OneConfig profile deletion on read-only cloud-synced folders and prevents spurious config watcher reloads when files have not changed.",
+  "description": "Fixes OneConfig profile deletion on read-only cloud-synced folders, prevents spurious config watcher reloads, and adds a Recently viewed mod list sort order.",
   "authors": [
     "24Client"
   ],
+  "entrypoints": {
+    "client": [
+      "org.polyfrost.oneconfigfixes.OneConfigFixesClient"
+    ]
+  },
   "mixins": [
     "mixins.${mod_id}.json"
   ],
